@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+body {
+    background-color: hsl(30, 38%, 92%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.container {
+    width: 650px;
+    height: 450px;
+    display: flex;
+}
+.content {
+    background-color: hsl(0, 0%, 100%);
+    padding: 2rem;
+}
+.content p{
+    font-family: "montserrat", sans-serif;
+    color: hsl(230, 9%, 62%);
+    font-weight: 600;
+    font-size: 17px;
+    margin-bottom: 1rem;
+    
+}
+.product_type {
+    font-family: "montserrat", sans-serif;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: hsl(228, 12%, 48%);
+    letter-spacing: 5px;
+    margin-bottom: 1rem;
+}
+.product_name {
+    font-family: "fraunces", serif;
+    text-transform: capitalize;
+    margin-bottom: 1rem;
+}
+.img img {
+    height: 450px;
+    width: 325px;
+}
+.precos {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+.precos h1 {
+    font-size: 40px;
+    margin-right: 1rem;
+    color: hsl(158, 36%, 37%);
+}
+.precos h3 {
+    color: hsl(230, 9%, 62%);
+    text-decoration: line-through;
+    text-decoration-thickness: 3px;
+}
+.btn {
+    text-align: center;
+}
+.btn button {
+    padding: 1rem 0;
+    width: 100%;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    font-size: 18px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+}
+.ajustes img{
+    margin-right: .5rem;
+}
